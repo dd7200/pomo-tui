@@ -7,7 +7,7 @@ A full-screen terminal pomodoro timer with a polished TUI, built in Go, designed
 █  █  █   █ ██ ██ █   █        █    █   █   █
 ████  █   █ █ █ █ █   █  ███   █    █   █   █
 █     █   █ █   █ █   █        █    █   █   █
-█      ███  █   █  ███          █    ███   ███
+█      ███  █   █  ███         █     ███   ███
 ```
 
 ## Features
