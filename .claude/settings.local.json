@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go mod:*)",
+      "Read(//usr/local/go/bin/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//Users/drew/go/bin/**)",
+      "Bash(echo $PATH)",
+      "Read(//usr/local/bin/**)",
+      "Read(//opt/**)",
+      "Bash(brew --prefix)",
+      "Read(//Users/drew/Tools/pomo-cli/$\\(brew --prefix\\)/bin/**)",
+      "Bash(source ~/.zshrc)",
+      "Bash(go version:*)",
+      "Bash(brew list:*)",
+      "Bash(ls /opt/homebrew/Cellar/go*)",
+      "Bash(git init:*)",
+      "Bash(git remote:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(python3:*)"
+    ]
+  }
+}
